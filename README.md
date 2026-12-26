@@ -1,11 +1,8 @@
 
 <div align="center">
 
-# WAFA ABBAS
 
-### Full-Stack Developer | AI & Machine Learning | Automation
-
-Building intelligent applications and transforming ideas into digital solutions.
+<img src="./Wafa%20Abbas%20AI%20developer%20banner%20%281%29.png" alt="Wafa Abbas - Developer Banner" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wafa%20Abbas-F97316?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=202124)](https://www.linkedin.com/in/wafaabbasdev/)
 [![GitHub](https://img.shields.io/badge/GitHub-wafaabbasdev-F97316?style=for-the-badge&logo=github&logoColor=white&labelColor=202124)](https://github.com/wafaabbasdev)
